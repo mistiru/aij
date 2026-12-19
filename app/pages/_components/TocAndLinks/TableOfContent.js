@@ -46,8 +46,5 @@ export default function TableOfContent() {
     done.current = true;
   }, []);
 
-  return (
-    <ul id="table-of-content">
-    </ul>
-  );
+  return <ul id="table-of-content"></ul>;
 }

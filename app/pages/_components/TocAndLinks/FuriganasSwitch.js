@@ -51,7 +51,9 @@ export default function FuriganasSwitch() {
       <label
         className="form-check-label"
         htmlFor="furiganas-switch"
-      >Furiganas</label>
+      >
+        Furiganas
+      </label>
     </div>
   );
 }

@@ -1,7 +1,3 @@
 export default function Intro({ children }) {
-  return (
-    <div className="text-center aij-intro">
-      {children}
-    </div>
-  );
+  return <div className="aij-intro text-center">{children}</div>;
 }

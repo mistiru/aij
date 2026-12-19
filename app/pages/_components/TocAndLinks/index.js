@@ -5,9 +5,12 @@ import TableOfContent from './TableOfContent';
 
 export default function TocAndLinks({ furiganas, children }) {
   return (
-    <div className="aij-toc" style={{ marginTop: '-0.5rem' }}>
+    <div
+      className="aij-toc"
+      style={{ marginTop: '-0.5rem' }}
+    >
       <div className="toc-col sticky-top pt-xl-2">
-        <p className="mb-2 text-xl-start text-center">
+        <p className="text-xl-start mb-2 text-center">
           <GoBackToIndex />
         </p>
 
@@ -19,21 +22,21 @@ export default function TocAndLinks({ furiganas, children }) {
         </p>
         <TableOfContent />
 
-        <hr/>
+        <hr />
 
-        {furiganas && <>
-          <FuriganasSwitch />
+        {furiganas && (
+          <>
+            <FuriganasSwitch />
 
-          <p className="small text-muted">
-            Passez votre souris sur les Kanjis pour afficher les Furiganas.
-          </p>
+            <p className="small text-muted">
+              Passez votre souris sur les Kanjis pour afficher les Furiganas.
+            </p>
 
-          <hr/>
-        </>}
+            <hr />
+          </>
+        )}
 
-        <p>
-          {children}
-        </p>
+        <p>{children}</p>
       </div>
     </div>
   );

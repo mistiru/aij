@@ -1,7 +1,3 @@
 export default function ExercisesLayout({ children }) {
-  return (
-    <div className="container py-2 aij-layout">
-      {children}
-    </div>
-  );
+  return <div className="aij-layout container py-2">{children}</div>;
 }

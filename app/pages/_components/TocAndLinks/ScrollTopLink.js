@@ -8,6 +8,8 @@ export default function ScrollTopLink() {
       onClick={() => {
         scrollTo(0, 0);
       }}
-    >Haut de page</button>
+    >
+      Haut de page
+    </button>
   );
 }
