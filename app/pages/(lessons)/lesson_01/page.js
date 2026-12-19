@@ -1,5 +1,27 @@
 import './page.css';
 
+import Image from 'next/image';
+
+import bigKeImg from '@/public/img/hiraganas/big-ke.png';
+import handFuImg from '@/public/img/hiraganas/hand-fu.png';
+import handKiImg from '@/public/img/hiraganas/hand-ki.png';
+import handNaImg from '@/public/img/hiraganas/hand-na.png';
+import handRiImg from '@/public/img/hiraganas/hand-ri.png';
+import handSaImg from '@/public/img/hiraganas/hand-sa.png';
+import handYaImg from '@/public/img/hiraganas/hand-ya.png';
+import pcFuImg from '@/public/img/hiraganas/pc-fu.png';
+import pcKiImg from '@/public/img/hiraganas/pc-ki.png';
+import pcNaImg from '@/public/img/hiraganas/pc-na.png';
+import pcRiImg from '@/public/img/hiraganas/pc-ri.png';
+import pcSaImg from '@/public/img/hiraganas/pc-sa.png';
+import pcStyleFuImg from '@/public/img/hiraganas/pc-style-fu.png';
+import pcStyleKiImg from '@/public/img/hiraganas/pc-style-ki.png';
+import pcStyleNaImg from '@/public/img/hiraganas/pc-style-na.png';
+import pcStyleRiImg from '@/public/img/hiraganas/pc-style-ri.png';
+import pcStyleSaImg from '@/public/img/hiraganas/pc-style-sa.png';
+import pcStyleYaImg from '@/public/img/hiraganas/pc-style-ya.png';
+import pcYaImg from '@/public/img/hiraganas/pc-ya.png';
+
 import ExternalLink from '@/components/ExternalLink';
 import Intro from '@/app/pages/_components/Intro';
 import TocAndLinks from '@/app/pages/_components/TocAndLinks';
@@ -419,68 +441,68 @@ export default function Lesson01() {
                 <tbody className="table-group-divider">
                 <tr>
                   <td className="border-end">
-                    <img className="kana-img" src="/img/hiraganas/hand-ki.png" alt="hand-ki"/>
+                    <Image className="kana-img" src={handKiImg} alt="hand-ki" />
                   </td>
                   <td>
-                    <img className="kana-img" src="/img/hiraganas/pc-ki.png" alt="pc-ki"/>
+                    <Image className="kana-img" src={pcKiImg} alt="pc-ki" />
                   </td>
                   <td>
-                    <img className="kana-img" src="/img/hiraganas/pc-style-ki.png" alt="pc-style-ki"/>
+                    <Image className="kana-img" src={pcStyleKiImg} alt="pc-style-ki" />
                   </td>
                 </tr>
                 <tr>
                   <td className="border-end">
-                    <img className="kana-img" src="/img/hiraganas/hand-sa.png" alt="hand-sa"/>
+                    <Image className="kana-img" src={handSaImg} alt="hand-sa" />
                   </td>
                   <td>
-                    <img className="kana-img" src="/img/hiraganas/pc-sa.png" alt="pc-sa"/>
+                    <Image className="kana-img" src={pcSaImg} alt="pc-sa" />
                   </td>
                   <td>
-                    <img className="kana-img" src="/img/hiraganas/pc-style-sa.png" alt="pc-style-sa"/>
+                    <Image className="kana-img" src={pcStyleSaImg} alt="pc-style-sa" />
                   </td>
                 </tr>
                 <tr>
                   <td className="border-end">
-                    <img className="kana-img" src="/img/hiraganas/hand-na.png" alt="hand-na"/>
+                    <Image className="kana-img" src={handNaImg} alt="hand-na" />
                   </td>
                   <td>
-                    <img className="kana-img" src="/img/hiraganas/pc-na.png" alt="pc-na"/>
+                    <Image className="kana-img" src={pcNaImg} alt="pc-na" />
                   </td>
                   <td>
-                    <img className="kana-img" src="/img/hiraganas/pc-style-na.png" alt="pc-style-na"/>
+                    <Image className="kana-img" src={pcStyleNaImg} alt="pc-style-na" />
                   </td>
                 </tr>
                 <tr>
                   <td className="border-end">
-                    <img className="kana-img" src="/img/hiraganas/hand-fu.png" alt="hand-fu"/>
+                    <Image className="kana-img" src={handFuImg} alt="hand-fu" />
                   </td>
                   <td>
-                    <img className="kana-img" src="/img/hiraganas/pc-fu.png" alt="pc-fu"/>
+                    <Image className="kana-img" src={pcFuImg} alt="pc-fu" />
                   </td>
                   <td>
-                    <img className="kana-img" src="/img/hiraganas/pc-style-fu.png" alt="pc-style-fu"/>
+                    <Image className="kana-img" src={pcStyleFuImg} alt="pc-style-fu" />
                   </td>
                 </tr>
                 <tr>
                   <td className="border-end">
-                    <img className="kana-img" src="/img/hiraganas/hand-ya.png" alt="hand-ya"/>
+                    <Image className="kana-img" src={handYaImg} alt="hand-ya" />
                   </td>
                   <td>
-                    <img className="kana-img" src="/img/hiraganas/pc-ya.png" alt="pc-ya"/>
+                    <Image className="kana-img" src={pcYaImg} alt="pc-ya" />
                   </td>
                   <td>
-                    <img className="kana-img" src="/img/hiraganas/pc-style-ya.png" alt="pc-style-ya"/>
+                    <Image className="kana-img" src={pcStyleYaImg} alt="pc-style-ya" />
                   </td>
                 </tr>
                 <tr>
                   <td className="border-end">
-                    <img className="kana-img" src="/img/hiraganas/hand-ri.png" alt="hand-ri"/>
+                    <Image className="kana-img" src={handRiImg} alt="hand-ri" />
                   </td>
                   <td>
-                    <img className="kana-img" src="/img/hiraganas/pc-ri.png" alt="pc-ri"/>
+                    <Image className="kana-img" src={pcRiImg} alt="pc-ri" />
                   </td>
                   <td>
-                    <img className="kana-img" src="/img/hiraganas/pc-style-ri.png" alt="pc-style-ri"/>
+                    <Image className="kana-img" src={pcStyleRiImg} alt="pc-style-ri" />
                   </td>
                 </tr>
                 </tbody>
@@ -582,7 +604,7 @@ export default function Lesson01() {
             </ul>
           </div>
           <div className="col-12 col-md-4 text-center">
-            <img src="/img/hiraganas/big-ke.png" alt="big-ke"/>
+            <Image src={bigKeImg} alt="big-ke" />
           </div>
         </div>
 
