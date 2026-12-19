@@ -36,6 +36,7 @@
     {
       "matchManagers": ["npm"],
       "matchPackageNames": [
+        "node",
         "pnpm",
 
         "@fortawesome/fontawesome-svg-core",
@@ -60,10 +61,9 @@
       "automerge": true
     },
     {
-      "matchManagers": ["docker-compose", "npm"],
-      "matchPackageNames": ["node"],
-      "matchUpdateTypes": ["patch", "minor"],
-      "enabled": false
+      "matchPackageNames": ["node", "@types/node"],
+      "matchUpdateTypes": ["major"],
+      "groupName": "node major"
     }
   ]
 }
