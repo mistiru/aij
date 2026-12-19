@@ -6,7 +6,15 @@
   "quoteProps": "consistent",
   "singleAttributePerLine": true,
   "singleQuote": true,
-  "sortImports": true,
+  "sortImports": {
+    "customGroups": [
+      {
+        "groupName": "repo",
+        "elementNamePattern": ["@repo/**"]
+      }
+    ],
+    "groups": ["builtin", "external", "repo", "internal", ["parent", "sibling", "index"], "unknown"]
+  },
   "sortPackageJson": {
     "sortScripts": true
   },

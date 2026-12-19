@@ -6,6 +6,17 @@
     "perf": "error"
   },
   "rules": {
+    "eslint/no-restricted-imports": [
+      "error",
+      {
+        "patterns": [
+          {
+            "group": ["../**"],
+            "message": "Import from a parent folder through the package's alias (#src/… or @/…), never ../: relative imports are for same-folder siblings only."
+          }
+        ]
+      }
+    ],
     "eslint/no-unused-vars": [
       "error",
       {
@@ -31,5 +42,13 @@
     "react/no-array-index-key": "off",
     "react/no-unknown-property": "error",
     "react/rules-of-hooks": "error"
-  }
+  },
+  "overrides": [
+    {
+      "files": ["**/.storybook/**"],
+      "rules": {
+        "eslint/no-restricted-imports": "off"
+      }
+    }
+  ]
 }
