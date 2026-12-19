@@ -84,9 +84,7 @@ export default function Index() {
                 <td>
                   <Link href="pages/lesson_08.html">Cours</Link>
                 </td>
-                <td>
-                  nominalisation, subordonnée relative, formes en -すぎる, -てしまう, particules
-                </td>
+                <td>nominalisation, subordonnée relative, formes en -すぎる, -てしまう, particules</td>
               </tr>
               <tr>
                 <td className="text-end">7.</td>
@@ -112,8 +110,7 @@ export default function Index() {
               <tr>
                 <td className="text-end">4.</td>
                 <td>
-                  <Link href="pages/lesson_04.html">Cours</Link> |{' '}
-                  <Link href="pages/exercises_04">Exos</Link>
+                  <Link href="pages/lesson_04.html">Cours</Link> | <Link href="pages/exercises_04">Exos</Link>
                 </td>
                 <td>verbes, formes en -て, particules を, と, で, に & ね</td>
               </tr>
@@ -143,15 +140,12 @@ export default function Index() {
                   </Link>{' '}
                   | <Link href="pages/exercises_02">Exos</Link>
                 </td>
-                <td>
-                  phrases simples, particules は, の & も, présentation, suffixes honorifiques
-                </td>
+                <td>phrases simples, particules は, の & も, présentation, suffixes honorifiques</td>
               </tr>
               <tr>
                 <td className="text-end">1.</td>
                 <td>
-                  <Link href="pages/lesson_01">Cours</Link> |{' '}
-                  <Link href="pages/exercises_01">Exos</Link>
+                  <Link href="pages/lesson_01">Cours</Link> | <Link href="pages/exercises_01">Exos</Link>
                 </td>
                 <td>systèmes d’écriture, Hiraganas</td>
               </tr>
@@ -199,10 +193,7 @@ export default function Index() {
                     Shirabe Jisho
                   </ExternalLink>
                 </td>
-                <td>
-                  Probablement la meilleure application de dictionnaire japonais pour Android / et
-                  pour iOS.
-                </td>
+                <td>Probablement la meilleure application de dictionnaire japonais pour Android / et pour iOS.</td>
               </tr>
               <tr>
                 <td>
@@ -213,9 +204,7 @@ export default function Index() {
                     Hiraganas / Katakanas
                   </ExternalLink>
                 </td>
-                <td>
-                  Page Wikipédia dédiée aux Kanas (navigation par le tableau à droite de la page).
-                </td>
+                <td>Page Wikipédia dédiée aux Kanas (navigation par le tableau à droite de la page).</td>
               </tr>
               <tr>
                 <td>
@@ -227,9 +216,8 @@ export default function Index() {
                   </ExternalLink>
                 </td>
                 <td>
-                  Logiciel de FlashCards (cartes à mémoriser) permettant de facilement retenir tout
-                  et n’importe quoi (comme du vocabulaire, des Kanjis, etc.). Disponible en ligne,
-                  sur PC et sur Android / iOS.
+                  Logiciel de FlashCards (cartes à mémoriser) permettant de facilement retenir tout et n’importe quoi
+                  (comme du vocabulaire, des Kanjis, etc.). Disponible en ligne, sur PC et sur Android / iOS.
                 </td>
               </tr>
               <tr>
@@ -241,10 +229,7 @@ export default function Index() {
                     Obenkyo
                   </ExternalLink>
                 </td>
-                <td>
-                  Une bonne application pour apprendre le japonais (Kanjis et grammaire) pour
-                  Android.
-                </td>
+                <td>Une bonne application pour apprendre le japonais (Kanjis et grammaire) pour Android.</td>
               </tr>
               <tr>
                 <td>
@@ -263,8 +248,8 @@ export default function Index() {
                   </ExternalLink>
                 </td>
                 <td>
-                  Extension de navigateur permettant de rechercher dans Jisho le texte sélectionné à
-                  l’aide d’un simple clic droit.
+                  Extension de navigateur permettant de rechercher dans Jisho le texte sélectionné à l’aide d’un simple
+                  clic droit.
                 </td>
               </tr>
             </tbody>

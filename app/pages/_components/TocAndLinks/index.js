@@ -28,9 +28,7 @@ export default function TocAndLinks({ furiganas, children }) {
           <>
             <FuriganasSwitch />
 
-            <p className="small text-muted">
-              Passez votre souris sur les Kanjis pour afficher les Furiganas.
-            </p>
+            <p className="small text-muted">Passez votre souris sur les Kanjis pour afficher les Furiganas.</p>
 
             <hr />
           </>

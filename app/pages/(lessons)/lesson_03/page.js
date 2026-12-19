@@ -120,11 +120,10 @@ export default function Lesson03() {
         </h2>
 
         <p>
-          Comme vu au cours n˚1, les <span className="notion">カタカナ</span> sont utilisés pour
-          écrire des mots étrangers, pour servir d’emphase dans une phrase, pour faire parler des
-          étrangers avec un fort accent ou des extraterrestres, ou encore pour remplacer certains{' '}
-          <span className="notion">漢字</span> dont il est usage d’écrire en{' '}
-          <span className="notion">カタカナ</span>.
+          Comme vu au cours n˚1, les <span className="notion">カタカナ</span> sont utilisés pour écrire des mots
+          étrangers, pour servir d’emphase dans une phrase, pour faire parler des étrangers avec un fort accent ou des
+          extraterrestres, ou encore pour remplacer certains <span className="notion">漢字</span> dont il est usage
+          d’écrire en <span className="notion">カタカナ</span>.
         </p>
 
         <p className="mb-1">
@@ -141,31 +140,30 @@ export default function Lesson03() {
             <span className="notion">Handakuten</span>.
           </li>
           <li>
-            On peut créer des <span className="notion">diphtongues</span> en les combinant,
-            exactement comme les <span className="notion">ひらがな</span>.
+            On peut créer des <span className="notion">diphtongues</span> en les combinant, exactement comme les{' '}
+            <span className="notion">ひらがな</span>.
           </li>
           <li>
-            On peut dédoubler un son consonne avec l’utilisation de{' '}
-            <span className="notion">ッ (petit tsu)</span>
+            On peut dédoubler un son consonne avec l’utilisation de <span className="notion">ッ (petit tsu)</span>
           </li>
         </ul>
 
         <p className="note">
-          On peut également allonger le son voyelle des <span className="notion">カタカナ</span>,
-          mais cela ne se fait pas comme pour les <span className="notion">ひらがな</span>. C’est en
-          effet beaucoup plus simple, car dans tous les cas sans exception, cela revient à utiliser{' '}
+          On peut également allonger le son voyelle des <span className="notion">カタカナ</span>, mais cela ne se fait
+          pas comme pour les <span className="notion">ひらがな</span>. C’est en effet beaucoup plus simple, car dans
+          tous les cas sans exception, cela revient à utiliser{' '}
           <span className="notion">le symbole de voyelle longue 「ー」 （長音【ちょうおん】）</span>
           .
           <br />
-          Ainsi, pour écrire le mot <span className="noun">sport</span> qui est un mot étranger tiré
-          de l’anglais, on écrira <span className="notion">スポーツ</span> (supo–tsu).
+          Ainsi, pour écrire le mot <span className="noun">sport</span> qui est un mot étranger tiré de l’anglais, on
+          écrira <span className="notion">スポーツ</span> (supo–tsu).
         </p>
 
         <p>
-          Les <span className="notion">カタカナ</span>, étant donné qu’ils servent à écrire des mots
-          étrangers, permettent de transcrire certains sons qu’il est impossible de transcrire avec
-          les <span className="notion">ひらがな</span>. Cela se fait en utilisant notamment une
-          voyelle de base diminuée de taille.
+          Les <span className="notion">カタカナ</span>, étant donné qu’ils servent à écrire des mots étrangers,
+          permettent de transcrire certains sons qu’il est impossible de transcrire avec les{' '}
+          <span className="notion">ひらがな</span>. Cela se fait en utilisant notamment une voyelle de base diminuée de
+          taille.
         </p>
 
         <div className="row">
@@ -292,17 +290,15 @@ export default function Lesson03() {
         </h2>
 
         <p>
-          Pour poser une question, on utilise la{' '}
-          <span className="notion">particule de fin de phrase か</span>. Il suffit de l’ajouter à la
-          fin d’une phrase simple, collée à <span className="notion">です</span>, pour en faire une
-          interrogation.
+          Pour poser une question, on utilise la <span className="notion">particule de fin de phrase か</span>. Il
+          suffit de l’ajouter à la fin d’une phrase simple, collée à <span className="notion">です</span>, pour en faire
+          une interrogation.
         </p>
 
         <p className="note">
-          Toutes les particules ne sont pas nécessairement attachées à un sous-groupe de mots d’une
-          phrase. Il existe des particules, qu’on appellera ici{' '}
-          <span className="notion">particule de fin de phrase</span>, qui peuvent être ajoutée après
-          une <em>proposition</em>, et même à la fin de la phrase toute entière.
+          Toutes les particules ne sont pas nécessairement attachées à un sous-groupe de mots d’une phrase. Il existe
+          des particules, qu’on appellera ici <span className="notion">particule de fin de phrase</span>, qui peuvent
+          être ajoutée après une <em>proposition</em>, et même à la fin de la phrase toute entière.
         </p>
 
         <div className="table-responsive">
@@ -367,11 +363,10 @@ export default function Lesson03() {
         </div>
 
         <p className="note">
-          Traditionnellement, en japonais, il n’y a pas de point d’interrogation pour indiquer
-          l’interrogation. La voix monte naturellement sur le <span className="notion">か</span>.
-          Seulement, à l’écrit en langage neutre (lors de textos par exemple, quand on se permet
-          d’omettre です), il n’est pas rare d’utiliser le point d’interrogation pour désambiguïser
-          la phrase.
+          Traditionnellement, en japonais, il n’y a pas de point d’interrogation pour indiquer l’interrogation. La voix
+          monte naturellement sur le <span className="notion">か</span>. Seulement, à l’écrit en langage neutre (lors de
+          textos par exemple, quand on se permet d’omettre です), il n’est pas rare d’utiliser le point d’interrogation
+          pour désambiguïser la phrase.
         </p>
 
         <h2
@@ -382,11 +377,10 @@ export default function Lesson03() {
         </h2>
 
         <p>
-          En japonais comme en français, il existe une manière de dire{' '}
-          <span className="notion">ce</span>, <span className="notion">ceci</span>,{' '}
-          <span className="notion">ici</span>, <span className="notion">lequel</span>,{' '}
-          <span className="notion">ce genre de</span>, etc. Tous ces mots sont construits suivant le
-          même schéma qui tient compte de la distance géographique (ou psychologique) entre le
+          En japonais comme en français, il existe une manière de dire <span className="notion">ce</span>,{' '}
+          <span className="notion">ceci</span>, <span className="notion">ici</span>,{' '}
+          <span className="notion">lequel</span>, <span className="notion">ce genre de</span>, etc. Tous ces mots sont
+          construits suivant le même schéma qui tient compte de la distance géographique (ou psychologique) entre le
           locuteur et ce qui est désigné.
         </p>
 
@@ -394,8 +388,7 @@ export default function Lesson03() {
 
         <ul>
           <li>
-            Ce qui est <span className="notion">proche du locuteur</span> :{' '}
-            <span className="notion">こ-</span>
+            Ce qui est <span className="notion">proche du locuteur</span> : <span className="notion">こ-</span>
           </li>
           <li>
             Ce qui est <span className="notion">proche de l’interlocuteur</span> ou{' '}
@@ -419,8 +412,8 @@ export default function Lesson03() {
         </h3>
 
         <p className="mb-1">
-          Les adjectifs démonstratifs se construisent en associant{' '}
-          <span className="notion">-の</span> au premier <span className="notion">かな</span>.
+          Les adjectifs démonstratifs se construisent en associant <span className="notion">-の</span> au premier{' '}
+          <span className="notion">かな</span>.
         </p>
 
         <div className="table-responsive">
@@ -503,8 +496,8 @@ export default function Lesson03() {
         </div>
 
         <p className="mb-1">
-          Il est possible d’exprimer <span className="notion">ce genre de</span> en remplaçant
-          simplement <span className="notion">-の</span> par <span className="notion">-んな</span>.
+          Il est possible d’exprimer <span className="notion">ce genre de</span> en remplaçant simplement{' '}
+          <span className="notion">-の</span> par <span className="notion">-んな</span>.
         </p>
 
         <div className="table-responsive">
@@ -519,8 +512,8 @@ export default function Lesson03() {
             <tbody className="table-group-divider">
               <tr>
                 <td>
-                  <span className="noun">une couleur</span> <span className="adj">de ce genre</span>{' '}
-                  (que je suis en train de montrer)
+                  <span className="noun">une couleur</span> <span className="adj">de ce genre</span> (que je suis en
+                  train de montrer)
                 </td>
                 <td>
                   <span className="adj">konna</span> <span className="noun">iro</span>
@@ -536,8 +529,8 @@ export default function Lesson03() {
               </tr>
               <tr>
                 <td>
-                  <span className="noun">une histoire</span>{' '}
-                  <span className="adj">comme celle-là</span> (que vous venez de citer / raconter)
+                  <span className="noun">une histoire</span> <span className="adj">comme celle-là</span> (que vous venez
+                  de citer / raconter)
                 </td>
                 <td>
                   <span className="adj">sonna</span> <span className="noun">hanashi</span>
@@ -553,8 +546,7 @@ export default function Lesson03() {
               </tr>
               <tr>
                 <td>
-                  (dans) <span className="noun">un cas</span>{' '}
-                  <span className="adj">comme celui-là</span>
+                  (dans) <span className="noun">un cas</span> <span className="adj">comme celui-là</span>
                 </td>
                 <td>
                   <span className="adj">anna</span> <span className="noun">baai</span>
@@ -597,8 +589,8 @@ export default function Lesson03() {
         </h3>
 
         <p className="mb-1">
-          Les pronoms démonstratifs se construisent en associant <span className="notion">-れ</span>{' '}
-          au premier <span className="notion">かな</span>.
+          Les pronoms démonstratifs se construisent en associant <span className="notion">-れ</span> au premier{' '}
+          <span className="notion">かな</span>.
         </p>
 
         <div className="table-responsive">
@@ -613,8 +605,8 @@ export default function Lesson03() {
             <tbody className="table-group-divider">
               <tr>
                 <td>
-                  <span className="pronoun">ceci</span> (proche de moi){' '}
-                  <span className="verb">est</span> <span className="noun">un journal intime.</span>
+                  <span className="pronoun">ceci</span> (proche de moi) <span className="verb">est</span>{' '}
+                  <span className="noun">un journal intime.</span>
                 </td>
                 <td>
                   <span className="pronoun">kore</span> <span className="part">wa</span>{' '}
@@ -633,9 +625,9 @@ export default function Lesson03() {
               </tr>
               <tr>
                 <td>
-                  <span className="part">Est-ce que</span> <span className="pronoun">cela</span>{' '}
-                  (proche de vous) <span className="verb">est</span>{' '}
-                  <span className="noun">une cuillère</span> <span className="part">?</span>
+                  <span className="part">Est-ce que</span> <span className="pronoun">cela</span> (proche de vous){' '}
+                  <span className="verb">est</span> <span className="noun">une cuillère</span> 
+                  <span className="part">?</span>
                 </td>
                 <td>
                   <span className="pronoun">sore</span> <span className="part">wa</span>{' '}
@@ -655,13 +647,12 @@ export default function Lesson03() {
               <tr>
                 <td>
                   <span className="pronoun">Qu’</span>
-                  <span className="verb">est</span>-ce que <span className="noun">cela là-bas</span>
-                   <span className="part">?</span> (peut être péjoratif)
+                  <span className="verb">est</span>-ce que <span className="noun">cela là-bas</span> 
+                  <span className="part">?</span> (peut être péjoratif)
                 </td>
                 <td>
                   <span className="pronoun">are</span> <span className="part">wa</span>{' '}
-                  <span className="noun">nan</span> <span className="verb">desu</span>{' '}
-                  <span className="part">ka.</span>
+                  <span className="noun">nan</span> <span className="verb">desu</span> <span className="part">ka.</span>
                 </td>
                 <td className="japanese easy">
                   <div>
@@ -706,9 +697,8 @@ export default function Lesson03() {
         <p className="mb-1">
           Il est possible d’utiliser la même série <span className="notion">こ-</span>,{' '}
           <span className="notion">そ-</span>, <span className="notion">あ-</span> et{' '}
-          <span className="notion">ど-</span> pour fabriquer des pronoms de lieu qui vont indiquer
-          une position géographique par rapport au locuteur. Cela se construit avec le suffixe{' '}
-          <span className="notion">-こ</span>.
+          <span className="notion">ど-</span> pour fabriquer des pronoms de lieu qui vont indiquer une position
+          géographique par rapport au locuteur. Cela se construit avec le suffixe <span className="notion">-こ</span>.
         </p>
 
         <p className="note">
@@ -728,8 +718,8 @@ export default function Lesson03() {
             <tbody className="table-group-divider">
               <tr>
                 <td>
-                  <span className="pronoun">Ici</span> (proche de moi){' '}
-                  <span className="verb">c’est</span> <span className="noun">chez moi.</span>
+                  <span className="pronoun">Ici</span> (proche de moi) <span className="verb">c’est</span>{' '}
+                  <span className="noun">chez moi.</span>
                 </td>
                 <td>
                   <span className="pronoun">koko</span> <span className="part">wa</span>{' '}
@@ -753,8 +743,8 @@ export default function Lesson03() {
               </tr>
               <tr>
                 <td>
-                  <span className="verb">C’est</span> <span className="noun">interdit</span> (de
-                  passer par) <span className="pronoun">là</span> (proche de vous) 
+                  <span className="verb">C’est</span> <span className="noun">interdit</span> (de passer par){' '}
+                  <span className="pronoun">là</span> (proche de vous) 
                   <span className="verb">!</span>
                 </td>
                 <td>
@@ -820,9 +810,8 @@ export default function Lesson03() {
         </div>
 
         <p className="mb-1">
-          Il est également possible de parler d’une direction ou une proximité plutôt que d’un
-          endroit précis. Cela se fait en utilisant le suffixe <span className="notion">-ちら</span>
-          .
+          Il est également possible de parler d’une direction ou une proximité plutôt que d’un endroit précis. Cela se
+          fait en utilisant le suffixe <span className="notion">-ちら</span>.
         </p>
 
         <div className="table-responsive">
@@ -837,8 +826,8 @@ export default function Lesson03() {
             <tbody className="table-group-divider">
               <tr>
                 <td>
-                  <span className="verb">(C’est)</span>{' '}
-                  <span className="pronoun">par ici / de ce côté-ci !</span> (s.-e. Suis-moi !)
+                  <span className="verb">(C’est)</span> <span className="pronoun">par ici / de ce côté-ci !</span>{' '}
+                  (s.-e. Suis-moi !)
                 </td>
                 <td>
                   <span className="pronoun">kochira</span> <span className="verb">desu.</span>
@@ -917,10 +906,10 @@ export default function Lesson03() {
         </div>
 
         <p className="note">
-          Il est possible d’utiliser <span className="notion">どちら</span> pour proposer un choix
-          entre plusieurs éléments. De manière plus générale, ces pronoms peuvent être utilisés à la
-          place des pronoms démonstratifs classiques pour élever légèrement le niveau de politesse,
-          tout comme on dirait en français “Voici mon frère” plutôt que “C'est mon frère”.
+          Il est possible d’utiliser <span className="notion">どちら</span> pour proposer un choix entre plusieurs
+          éléments. De manière plus générale, ces pronoms peuvent être utilisés à la place des pronoms démonstratifs
+          classiques pour élever légèrement le niveau de politesse, tout comme on dirait en français “Voici mon frère”
+          plutôt que “C'est mon frère”.
         </p>
 
         <div className="table-responsive">
@@ -935,14 +924,13 @@ export default function Lesson03() {
             <tbody className="table-group-divider">
               <tr>
                 <td>
-                  <span className="part">Et</span> <span className="pronoun">vous</span>{' '}
-                  <span className="part">?</span> <span className="adv">Qu’</span>
+                  <span className="part">Et</span> <span className="pronoun">vous</span> <span className="part">?</span>{' '}
+                  <span className="adv">Qu’</span>
                   <span className="verb">en pensez-vous</span> <span className="part">?</span>
                 </td>
                 <td>
                   <span className="pronoun">sochira</span> <span className="part">wa?</span>{' '}
-                  <span className="adv">dou</span> <span className="verb">desu</span>{' '}
-                  <span className="part">ka.</span>
+                  <span className="adv">dou</span> <span className="verb">desu</span> <span className="part">ka.</span>
                 </td>
                 <td className="japanese easy">
                   <div>

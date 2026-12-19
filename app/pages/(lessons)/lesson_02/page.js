@@ -137,9 +137,9 @@ export default function Lesson02() {
         </h2>
 
         <p>
-          Ce que j’appelle phrase simple est une phrase <span className="notion">déclarative</span>{' '}
-          dans le sens où elle sert à donner une information sur quelque chose, ou bien dont la
-          réponse, dans le cas d’une interrogation, sera une phrase simple.
+          Ce que j’appelle phrase simple est une phrase <span className="notion">déclarative</span> dans le sens où elle
+          sert à donner une information sur quelque chose, ou bien dont la réponse, dans le cas d’une interrogation,
+          sera une phrase simple.
           <br />
           Ce sont des phrases que l’on peut reformuler approximativement en utilisant la locution{' '}
           <span className="verb">c’est</span>.
@@ -197,21 +197,19 @@ export default function Lesson02() {
         </div>
 
         <p>
-          Comme on peut le voir avec la dernière phrase, le japonais est fondamentalement différent
-          du français, et cela, jusqu’à a manière même de penser. Toutes les phrases déclaratives en
-          français ne se traduiront pas par des phrases simples en japonais. C’est par exemple le
-          cas des phrases du type <span className="verb">Il y a </span>…
+          Comme on peut le voir avec la dernière phrase, le japonais est fondamentalement différent du français, et
+          cela, jusqu’à a manière même de penser. Toutes les phrases déclaratives en français ne se traduiront pas par
+          des phrases simples en japonais. C’est par exemple le cas des phrases du type{' '}
+          <span className="verb">Il y a </span>…
         </p>
 
         <p>
-          Contrairement au français où c’est la place des mots qui détermine leur sens, le japonais
-          utilise des <span className="part">particules</span> pour définir le sens des mots qui la
-          précède. Le <span className="verb">verbe</span>, quant à lui, est placé à la fin de la
-          proposition.
+          Contrairement au français où c’est la place des mots qui détermine leur sens, le japonais utilise des{' '}
+          <span className="part">particules</span> pour définir le sens des mots qui la précède. Le{' '}
+          <span className="verb">verbe</span>, quant à lui, est placé à la fin de la proposition.
           <br />
-          Toutes les phrases japonaises fonctionnent sur ce principe. C’est un peu comme les Lego™,
-          avec les <span className="part">particules</span>, on peut construire toutes les phrases
-          possibles.
+          Toutes les phrases japonaises fonctionnent sur ce principe. C’est un peu comme les Lego™, avec les{' '}
+          <span className="part">particules</span>, on peut construire toutes les phrases possibles.
         </p>
 
         <p>En ce qui concerne la phrase simple, on va utiliser deux choses :</p>
@@ -220,15 +218,12 @@ export default function Lesson02() {
           <li>
             Une particule qui indique de quoi on parle : <span className="part">は</span>
             <br />
-            On appelle généralement cette particule la particule de{' '}
-            <span className="notion">thème</span>.
+            On appelle généralement cette particule la particule de <span className="notion">thème</span>.
             <br />
-            Quand <span className="part">は</span> est utilisé en tant que particule, alors elle se
-            prononce toujours <span className="notion">wa</span>.
+            Quand <span className="part">は</span> est utilisé en tant que particule, alors elle se prononce toujours{' '}
+            <span className="notion">wa</span>.
           </li>
-          <li>
-            Une forme verbale qui va servir à donner une information au sujet de ce dont on parle.
-          </li>
+          <li>Une forme verbale qui va servir à donner une information au sujet de ce dont on parle.</li>
         </ul>
 
         <p>La phrase simple aura alors cette allure :</p>
@@ -239,9 +234,9 @@ export default function Lesson02() {
         </p>
 
         <p className="note">
-          Très souvent, on peut omettre le <span className="part">thème</span> de la phrase quand
-          celui-ci est trivial ou qu’il a déjà été énoncé en amont. Cela évite d’une part la
-          répétition et évite de paraitre pompeux quand on parle de soi.
+          Très souvent, on peut omettre le <span className="part">thème</span> de la phrase quand celui-ci est trivial
+          ou qu’il a déjà été énoncé en amont. Cela évite d’une part la répétition et évite de paraitre pompeux quand on
+          parle de soi.
           <br />
           La structure de la phrase devient alors simplement : 「l’information en question」
           <span className="verb">です</span> 。
@@ -297,9 +292,8 @@ export default function Lesson02() {
               <tr>
                 <td>Le mont Fuji est haut.</td>
                 <td>
-                  <span className="part">En parlant du</span>{' '}
-                  <span className="person">mont Fuji,</span> <span className="verb">c’est</span>{' '}
-                  <span className="adj">haut.</span>
+                  <span className="part">En parlant du</span> <span className="person">mont Fuji,</span>{' '}
+                  <span className="verb">c’est</span> <span className="adj">haut.</span>
                 </td>
                 <td>
                   <span className="person">fuji-san</span> <span className="part">wa</span>{' '}
@@ -332,17 +326,15 @@ export default function Lesson02() {
         <h3 id="négation-passé">Négation & passé</h3>
 
         <p>
-          Tout comme en français, les phrases japonaises peuvent se conjuguer au négatif et au
-          passé. En revanche, comme c’est le cas également dans beaucoup d’autres langues, il n’y a
-          pas de forme exprimant le futur.
+          Tout comme en français, les phrases japonaises peuvent se conjuguer au négatif et au passé. En revanche, comme
+          c’est le cas également dans beaucoup d’autres langues, il n’y a pas de forme exprimant le futur.
         </p>
 
         <p>
-          À la différence du français, il n’y a qu’une seule et unique manière d’exprimer le passé
-          ou la négation. Un fait est soit présent, soit passé, soit non existant dans le présent,
-          soit non existant dans le passé. De plus, l’expression du passé et de la négation se font
-          systématiquement sur le verbe, et donc <span className="notion">です</span> dans le cas de
-          nos phrases simples.
+          À la différence du français, il n’y a qu’une seule et unique manière d’exprimer le passé ou la négation. Un
+          fait est soit présent, soit passé, soit non existant dans le présent, soit non existant dans le passé. De
+          plus, l’expression du passé et de la négation se font systématiquement sur le verbe, et donc{' '}
+          <span className="notion">です</span> dans le cas de nos phrases simples.
         </p>
 
         <div className="table-responsive">
@@ -373,8 +365,7 @@ export default function Lesson02() {
               </tr>
               <tr>
                 <td>
-                  <span className="verb">Ce n’est pas</span>{' '}
-                  <span className="noun">une souris.</span>
+                  <span className="verb">Ce n’est pas</span> <span className="noun">une souris.</span>
                 </td>
                 <td>
                   <span className="noun">nezumi</span> <span className="verb">ja arimasen.</span>
@@ -407,12 +398,10 @@ export default function Lesson02() {
               </tr>
               <tr>
                 <td>
-                  <span className="verb">Ce n’était pas</span>{' '}
-                  <span className="noun">un ours.</span>
+                  <span className="verb">Ce n’était pas</span> <span className="noun">un ours.</span>
                 </td>
                 <td>
-                  <span className="noun">kuma</span>{' '}
-                  <span className="verb">ja arimasen deshita.</span>
+                  <span className="noun">kuma</span> <span className="verb">ja arimasen deshita.</span>
                 </td>
                 <td className="japanese easy">
                   <div>
@@ -432,21 +421,20 @@ export default function Lesson02() {
         <h3 id="forme-neutre-polie">Forme neutre / polie</h3>
 
         <p>
-          En japonais, il y a plusieurs manières de parler. Un peu comme notre langage familier,
-          courant et soutenu, on parlera alors en japonais de{' '}
-          <span className="notion">forme neutre</span>, <span className="notion">forme polie</span>{' '}
-          ou <span className="notion">forme honorifique</span>.
+          En japonais, il y a plusieurs manières de parler. Un peu comme notre langage familier, courant et soutenu, on
+          parlera alors en japonais de <span className="notion">forme neutre</span>,{' '}
+          <span className="notion">forme polie</span> ou <span className="notion">forme honorifique</span>.
           <br />
-          <span className="notion">です</span> (et ses déclinaisons vues ci-dessus) correspondent à
-          la manière de parler <span className="notion">polie</span>.
+          <span className="notion">です</span> (et ses déclinaisons vues ci-dessus) correspondent à la manière de parler{' '}
+          <span className="notion">polie</span>.
         </p>
 
         <p>
           Il est possible d’utiliser la <span className="notion">forme neutre</span> de{' '}
-          <span className="notion">です</span>, mais le discours est alors familier. Donc, comme la
-          politesse est très importante dans les relations interpersonnelles, surtout quand un plus
-          jeune s’adresse à un plus âgé, ou bien un moins gradé à un plus gradé, il faudra être
-          prudent dans l’utilisation de ces <span className="notion">formes neutres</span>.
+          <span className="notion">です</span>, mais le discours est alors familier. Donc, comme la politesse est très
+          importante dans les relations interpersonnelles, surtout quand un plus jeune s’adresse à un plus âgé, ou bien
+          un moins gradé à un plus gradé, il faudra être prudent dans l’utilisation de ces{' '}
+          <span className="notion">formes neutres</span>.
           <br />
           <strong>
             Personne ne critiquera l’utilisation de formes polies, alors que{' '}
@@ -456,9 +444,8 @@ export default function Lesson02() {
 
         <p className="note">
           Les différentes formes s’appliquent à tous les verbes, et non pas seulement à{' '}
-          <span className="notion">です</span>. À l’instar de <span className="notion">です</span>,
-          l’utilisation de la <span className="notion">forme neutre</span> est quelques fois
-          "obligatoire" avec les autres verbes.
+          <span className="notion">です</span>. À l’instar de <span className="notion">です</span>, l’utilisation de la{' '}
+          <span className="notion">forme neutre</span> est quelques fois "obligatoire" avec les autres verbes.
         </p>
 
         <div className="table-responsive">
@@ -521,10 +508,10 @@ export default function Lesson02() {
         </div>
 
         <p className="note">
-          Hormis le côté familier, l’utilisation de <span className="notion">だ</span> implique une
-          certaine force d’affirmation, d’assertion. Il est alors impossible de poser une{' '}
-          <ExternalLink href="lesson_03#expression-interrogation">question</ExternalLink> en
-          utilisant <span className="notion">だ</span>.
+          Hormis le côté familier, l’utilisation de <span className="notion">だ</span> implique une certaine force
+          d’affirmation, d’assertion. Il est alors impossible de poser une{' '}
+          <ExternalLink href="lesson_03#expression-interrogation">question</ExternalLink> en utilisant{' '}
+          <span className="notion">だ</span>.
         </p>
 
         <h2
@@ -536,8 +523,7 @@ export default function Lesson02() {
 
         <p>
           Pour exprimer l’appartenance d’une chose envers une autre, on utilise la particule{' '}
-          <span className="part">の</span>. Cette particule s’utilise entre deux noms et respecte le
-          schéma suivant :
+          <span className="part">の</span>. Cette particule s’utilise entre deux noms et respecte le schéma suivant :
         </p>
 
         <p className="fs-5 fw-bold text-center">
@@ -606,15 +592,13 @@ export default function Lesson02() {
         </div>
 
         <p className="note">
-          Quelques fois, la particule <span className="part">の</span> peut exprimer autre chose que
-          l’appartenance même placée entre deux <span className="noun">noms</span>. C’est par
-          exemple le cas pour le groupe nominal : <span className="noun">l’étude</span>{' '}
-          <span className="part">du</span> <span className="noun">japonais</span>.
+          Quelques fois, la particule <span className="part">の</span> peut exprimer autre chose que l’appartenance même
+          placée entre deux <span className="noun">noms</span>. C’est par exemple le cas pour le groupe nominal :{' '}
+          <span className="noun">l’étude</span> <span className="part">du</span> <span className="noun">japonais</span>.
           <br />
           On ne peut pas vraiment dire que l’étude appartient au japonais. Dans ce cas, on parle de{' '}
-          <ExternalLink href="lesson_07#no-adjectifs">fonction qualificative</ExternalLink> de la
-          particule <span className="part">の</span>. La structure japonaise est la même, mais le
-          sens est différent en français.
+          <ExternalLink href="lesson_07#no-adjectifs">fonction qualificative</ExternalLink> de la particule{' '}
+          <span className="part">の</span>. La structure japonaise est la même, mais le sens est différent en français.
         </p>
 
         <div className="table-responsive">
@@ -646,8 +630,7 @@ export default function Lesson02() {
                   </div>
                 </td>
                 <td>
-                  <span className="noun">étude</span>{' '}
-                  <span className="part">qualifiée par / portant sur</span>{' '}
+                  <span className="noun">étude</span> <span className="part">qualifiée par / portant sur</span>{' '}
                   <span className="noun">le japonais</span>
                 </td>
               </tr>
@@ -685,10 +668,9 @@ export default function Lesson02() {
         </h2>
 
         <p>
-          Pour exprimer qu’une chose est également comme une autre énoncée précédemment, on utilise
-          la particule <span className="notion">も</span>. Tout comme la particule{' '}
-          <span className="notion">は</span>, elle indique ce dont on parle, le thème de la
-          discussion, mais crée un lien de similarité avec le thème précédent.
+          Pour exprimer qu’une chose est également comme une autre énoncée précédemment, on utilise la particule{' '}
+          <span className="notion">も</span>. Tout comme la particule <span className="notion">は</span>, elle indique
+          ce dont on parle, le thème de la discussion, mais crée un lien de similarité avec le thème précédent.
         </p>
 
         <div className="table-responsive">
@@ -711,8 +693,8 @@ export default function Lesson02() {
                 </td>
                 <td>
                   <span className="noun">watashi</span> <span className="part">no</span>{' '}
-                  <span className="noun">inu</span> <span className="part">wa</span>{' '}
-                  <span className="adj">shiroi</span> <span className="verb">desu.</span>
+                  <span className="noun">inu</span> <span className="part">wa</span> <span className="adj">shiroi</span>{' '}
+                  <span className="verb">desu.</span>
                 </td>
                 <td className="japanese easy">
                   <div>
@@ -772,19 +754,17 @@ export default function Lesson02() {
         </h2>
 
         <p>
-          La présentation au Japon est quelque chose d’important et de très conventionnel. Peu
-          importe où vous vous rendez, on vous demandera toujours de vous présenter (un minimum, le
-          nom et la fonction sociale au moins).
+          La présentation au Japon est quelque chose d’important et de très conventionnel. Peu importe où vous vous
+          rendez, on vous demandera toujours de vous présenter (un minimum, le nom et la fonction sociale au moins).
           <br />
-          Les Japonais ne s’appellent pas par <span className="noun">tu</span> ou{' '}
-          <span className="noun">il</span> lorsqu’ils communiquent, mais ils préfèrent utiliser{' '}
-          <span className="person">le nom de la personne</span>. Par conséquent, ils veulent au
-          moins connaître le nom de leur interlocuteur.
+          Les Japonais ne s’appellent pas par <span className="noun">tu</span> ou <span className="noun">il</span>{' '}
+          lorsqu’ils communiquent, mais ils préfèrent utiliser <span className="person">le nom de la personne</span>.
+          Par conséquent, ils veulent au moins connaître le nom de leur interlocuteur.
         </p>
 
         <p>
-          La présentation se dit <span className="noun">自己紹介【じこしょうかい】</span>. Une
-          présentation typique en japonais, c’est au minimum :
+          La présentation se dit <span className="noun">自己紹介【じこしょうかい】</span>. Une présentation typique en
+          japonais, c’est au minimum :
         </p>
 
         <div className="table-responsive">
@@ -847,9 +827,8 @@ export default function Lesson02() {
               </tr>
               <tr>
                 <td>
-                  <span>Je</span> <span className="verb">suis</span>{' '}
-                  <span className="noun">ancien étudiant</span> <span className="part">de</span>{' '}
-                  <span className="noun">l’n7.</span>
+                  <span>Je</span> <span className="verb">suis</span> <span className="noun">ancien étudiant</span>{' '}
+                  <span className="part">de</span> <span className="noun">l’n7.</span>
                 </td>
                 <td>
                   <span className="orga">ensetto</span> <span className="part">no</span>{' '}
@@ -884,14 +863,14 @@ export default function Lesson02() {
         </div>
 
         <p className="note">
-          Les phrases précédées d’un astérisque sont des formules de politesse et ne se traduisent
-          pas du tout par ça littéralement.
+          Les phrases précédées d’un astérisque sont des formules de politesse et ne se traduisent pas du tout par ça
+          littéralement.
         </p>
 
         <p className="note">
-          On remarque encore une fois que la particule <span className="part">は</span> (et donc le
-          thème) n’apparaît qu’une seule fois dans tout le paragraphe. En effet, une fois que le
-          thème est précisé, inutile de le repréciser, ça ferait vraiment prétentieux.
+          On remarque encore une fois que la particule <span className="part">は</span> (et donc le thème) n’apparaît
+          qu’une seule fois dans tout le paragraphe. En effet, une fois que le thème est précisé, inutile de le
+          repréciser, ça ferait vraiment prétentieux.
         </p>
 
         <h2
@@ -902,29 +881,25 @@ export default function Lesson02() {
         </h2>
 
         <p>
-          Comme dit précédemment, les Japonais s’appellent entre eux par leur nom. C’est un peu
-          comme quand nous nous adressons entre nous par notre nom de famille, du genre{' '}
-          <span className="notion">M. Wani</span>, ou bien encore{' '}
-          <span className="notion">Maître Wani</span> dans le cas d’un avocat ou professeur par
-          exemple.
+          Comme dit précédemment, les Japonais s’appellent entre eux par leur nom. C’est un peu comme quand nous nous
+          adressons entre nous par notre nom de famille, du genre <span className="notion">M. Wani</span>, ou bien
+          encore <span className="notion">Maître Wani</span> dans le cas d’un avocat ou professeur par exemple.
           <br />
           Les titres que nous utilisons en français se traduisent alors par des{' '}
-          <span className="notion">suffixes honorifiques</span> en japonais. La manière correcte de
-          s’adresser à une personne, ou bien de parler d’une personne, est de citer son nom de
-          famille puis d’y attacher un <span className="notion">suffixe honorifique</span>.
+          <span className="notion">suffixes honorifiques</span> en japonais. La manière correcte de s’adresser à une
+          personne, ou bien de parler d’une personne, est de citer son nom de famille puis d’y attacher un{' '}
+          <span className="notion">suffixe honorifique</span>.
         </p>
 
         <p className="note">
-          Ne pas utiliser de <span className="notion">suffixe honorifique</span> en japonais est
-          réservé aux personnes très proches, voir intimes. Là où en français, on pourrait se passer
-          de titre et se tutoyer entre partenaires au sein d’une entreprise par exemple, ou bien
-          plus naturellement, quand un professeur s’adresse à des élèves, en japonais, ce serait
-          synonyme d’un très grand manque de respect.
+          Ne pas utiliser de <span className="notion">suffixe honorifique</span> en japonais est réservé aux personnes
+          très proches, voir intimes. Là où en français, on pourrait se passer de titre et se tutoyer entre partenaires
+          au sein d’une entreprise par exemple, ou bien plus naturellement, quand un professeur s’adresse à des élèves,
+          en japonais, ce serait synonyme d’un très grand manque de respect.
         </p>
 
         <p>
-          Il existe tout un tas de <span className="notion">suffixes honorifiques</span> dont voici
-          les plus courants :
+          Il existe tout un tas de <span className="notion">suffixes honorifiques</span> dont voici les plus courants :
         </p>
 
         <div className="table-responsive">
@@ -941,65 +916,60 @@ export default function Lesson02() {
                 <td className="auto-cell">さん</td>
                 <td>san</td>
                 <td>
-                  Niveau de politesse standard. C'est ainsi que s’appellent la plupart des gens qui
-                  ne se connaissent pas, ou qui ont un lien d’égal à égal. C’est ce qui correspond
-                  le plus à notre Monsieur ou Madame.
+                  Niveau de politesse standard. C'est ainsi que s’appellent la plupart des gens qui ne se connaissent
+                  pas, ou qui ont un lien d’égal à égal. C’est ce qui correspond le plus à notre Monsieur ou Madame.
                 </td>
               </tr>
               <tr>
                 <td className="auto-cell">さま</td>
                 <td>sama</td>
                 <td>
-                  Niveau de politesse utilisé quand on s’adresse à quelqu’un d’une classe sociale
-                  supérieure. Il n’est plus utilisé couramment de nos jours, mais on le retrouve
-                  beaucoup dans les animes où la marque de respect entre deux personnage se veut
-                  prononcée, ou bien lorsque le jeu s’y prête comme dans les maid cafés.
+                  Niveau de politesse utilisé quand on s’adresse à quelqu’un d’une classe sociale supérieure. Il n’est
+                  plus utilisé couramment de nos jours, mais on le retrouve beaucoup dans les animes où la marque de
+                  respect entre deux personnage se veut prononcée, ou bien lorsque le jeu s’y prête comme dans les maid
+                  cafés.
                 </td>
               </tr>
               <tr>
                 <td className="auto-cell">くん</td>
                 <td>kun</td>
                 <td>
-                  Très souvent pour les jeunes garçons ou les amis masculins. C’est comme ça qu’un
-                  enseignant s’adresse à ses élèves, et que les élèves s’appellent entre eux par
-                  exemple.
+                  Très souvent pour les jeunes garçons ou les amis masculins. C’est comme ça qu’un enseignant s’adresse
+                  à ses élèves, et que les élèves s’appellent entre eux par exemple.
                 </td>
               </tr>
               <tr>
                 <td className="auto-cell">ちゃん</td>
                 <td>chan</td>
                 <td>
-                  Très souvent pour les bébés, enfants très jeunes et personnes très proches,
-                  généralement de sexe féminin (amis d’enfance, petite copine). Il est également
-                  l’équivalent de くん pour les jeunes filles et les amies entre elles.
+                  Très souvent pour les bébés, enfants très jeunes et personnes très proches, généralement de sexe
+                  féminin (amis d’enfance, petite copine). Il est également l’équivalent de くん pour les jeunes filles
+                  et les amies entre elles.
                 </td>
               </tr>
               <tr>
                 <td className="auto-cell">どの</td>
                 <td>dono</td>
                 <td>
-                  Aujourd’hui, il n’est plus utilisé que dans certains documents officiels. À
-                  l’époque en revanche, il était utilisé pour les nobles et les samouraïs, de la
-                  même manière que さん.
+                  Aujourd’hui, il n’est plus utilisé que dans certains documents officiels. À l’époque en revanche, il
+                  était utilisé pour les nobles et les samouraïs, de la même manière que さん.
                 </td>
               </tr>
               <tr>
                 <td className="auto-cell">せんぱい</td>
                 <td>senpai</td>
                 <td>
-                  Signifie littéralement senior, le compagnon qui était là avant. Il est utilisé
-                  envers les personnes ayant plus d’expérience dans un domaine, plus d’ancienneté ou
-                  simplement plus âgés. Très utilisé à l’école dans les clubs par exemple, ou dans
-                  le monde professionnel.
+                  Signifie littéralement senior, le compagnon qui était là avant. Il est utilisé envers les personnes
+                  ayant plus d’expérience dans un domaine, plus d’ancienneté ou simplement plus âgés. Très utilisé à
+                  l’école dans les clubs par exemple, ou dans le monde professionnel.
                 </td>
               </tr>
               <tr>
                 <td className="auto-cell">せんせい</td>
                 <td>sensei</td>
                 <td>
-                  Équivalent de Professeur en français. Impose une très forte valeur de respect, et
-                  ne doit être utilisé que quand la personne qui enseigne, ou qui a la connaissance,
-                  est légitime (diplôme).
+                  Équivalent de Professeur en français. Impose une très forte valeur de respect, et ne doit être utilisé
+                  que quand la personne qui enseigne, ou qui a la connaissance, est légitime (diplôme).
                 </td>
               </tr>
             </tbody>
@@ -1020,8 +990,8 @@ export default function Lesson02() {
             <tbody className="table-group-divider">
               <tr>
                 <td>
-                  <span className="person">Monsieur Ishikawa</span>{' '}
-                  <span className="verb">est</span> <span className="adj">grand.</span>
+                  <span className="person">Monsieur Ishikawa</span> <span className="verb">est</span>{' '}
+                  <span className="adj">grand.</span>
                 </td>
                 <td>
                   <span className="person">ishikawa-san</span> <span className="part">wa</span>{' '}
@@ -1042,14 +1012,12 @@ export default function Lesson02() {
               </tr>
               <tr>
                 <td>
-                  <span className="person">La petite Lulu</span>{' '}
-                  <span className="verb">n’était pas</span>{' '}
+                  <span className="person">La petite Lulu</span> <span className="verb">n’était pas</span>{' '}
                   <span className="noun">une adulte.</span>
                 </td>
                 <td>
                   <span className="person">ruru-chan</span> <span className="part">wa</span>{' '}
-                  <span className="noun">otona</span>{' '}
-                  <span className="verb">ja arimasen deshita.</span>
+                  <span className="noun">otona</span> <span className="verb">ja arimasen deshita.</span>
                 </td>
                 <td className="japanese easy">
                   <div>

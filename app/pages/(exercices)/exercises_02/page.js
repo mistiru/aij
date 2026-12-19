@@ -28,11 +28,10 @@ export default function Exercises02() {
         </h3>
 
         <p>
-          Utilisez le même schéma que vu{' '}
-          <ExternalLink href="lesson_02#jikoshoukai">en cours</ExternalLink>, et présentez-vous.
+          Utilisez le même schéma que vu <ExternalLink href="lesson_02#jikoshoukai">en cours</ExternalLink>, et
+          présentez-vous.
           <br />
-          Ajoutez votre hobby favori et n’hésitez pas à aller chercher sur Internet pour le
-          vocabulaire manquant.
+          Ajoutez votre hobby favori et n’hésitez pas à aller chercher sur Internet pour le vocabulaire manquant.
         </p>
 
         <div className="table-responsive">
@@ -165,9 +164,7 @@ export default function Exercises02() {
                   </div>
                 </td>
                 <td>
-                  <span className="answer">
-                    Le stylo du professeur d’allemand non plus n’était pas bleu.
-                  </span>
+                  <span className="answer">Le stylo du professeur d’allemand non plus n’était pas bleu.</span>
                 </td>
               </tr>
             </tbody>
