@@ -19,7 +19,6 @@
       enabled: true,
       schedule: ['* 9-11 * * 6'],
       groupName: 'constraints-safe',
-      labels: ['constraints-safe'],
       automerge: true,
       // A regenerated lock file has no release date to age, so the check
       // would stay pending and block the automerge.
@@ -35,11 +34,6 @@
     },
     {
       matchManagers: ['npm'],
-      matchDepTypes: ['peerDependencies'],
-      rangeStrategy: 'widen',
-    },
-    {
-      matchManagers: ['npm'],
       matchPackageNames: [
         // Dependencies (range admits patch only: ^0.x or ~)
         'next',
@@ -50,7 +44,6 @@
       matchUpdateTypes: ['patch'],
       schedule: ['* 9-11 * * 6'],
       groupName: 'constraints-safe',
-      labels: ['constraints-safe'],
       automerge: true,
     },
     {
@@ -77,7 +70,6 @@
       matchUpdateTypes: ['patch', 'minor'],
       schedule: ['* 9-11 * * 6'],
       groupName: 'constraints-safe',
-      labels: ['constraints-safe'],
       automerge: true,
     },
     {
