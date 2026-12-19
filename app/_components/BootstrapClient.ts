@@ -7,6 +7,8 @@ export default function BootstrapClient() {
 
   useEffect(() => {
     if (done.current) return;
+    // Bootstrap ships no types, and goes away when the site moves to Tailwind.
+    // oxlint-disable-next-line typescript/no-require-imports
     require('bootstrap/dist/js/bootstrap.bundle.min.js');
     done.current = true;
   }, []);

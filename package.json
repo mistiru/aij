@@ -5,9 +5,10 @@
   "type": "module",
   "scripts": {
     "build": "next build",
-    "check": "oxlint && oxfmt --check",
+    "check": "oxlint && oxfmt --check && next typegen && tsc",
     "clean": "rm -rf node_modules .next",
     "dev": "next dev",
+    "fix": "oxlint --fix && oxfmt",
     "start": "next start"
   },
   "dependencies": {
@@ -22,9 +23,14 @@
     "react-dom": "^19.3.1"
   },
   "devDependencies": {
+    "@types/node": "^26.6.12",
+    "@types/react": "^19.3.4",
+    "@types/react-dom": "^19.3.0",
     "babel-plugin-react-compiler": "^1.0.0",
     "oxfmt": "^0.81.0",
-    "oxlint": "^1.98.0"
+    "oxlint": "^1.98.0",
+    "oxlint-tsgolint": "^7.1.2000",
+    "typescript": "^7.1.2"
   },
   "devEngines": {
     "runtime": {

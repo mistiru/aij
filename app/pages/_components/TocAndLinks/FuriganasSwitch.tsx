@@ -5,7 +5,7 @@ import { useEffect, useRef, useSyncExternalStore } from 'react';
 const STORAGE_KEY = 'show-furiganas';
 const CHANGE_EVENT = 'show-furiganas-change';
 
-function subscribe(onChange) {
+function subscribe(onChange: () => void) {
   window.addEventListener('storage', onChange);
   window.addEventListener(CHANGE_EVENT, onChange);
   return () => {
@@ -18,7 +18,7 @@ const getSnapshot = () => localStorage.getItem(STORAGE_KEY) !== 'false';
 
 const getServerSnapshot = () => false;
 
-function setShowFuriganas(showFuriganas) {
+function setShowFuriganas(showFuriganas: boolean) {
   if (showFuriganas) {
     localStorage.removeItem(STORAGE_KEY);
   } else {
@@ -28,7 +28,7 @@ function setShowFuriganas(showFuriganas) {
 }
 
 export default function FuriganasSwitch() {
-  const ref = useRef(null);
+  const ref = useRef<HTMLInputElement>(null);
   const showFuriganas = useSyncExternalStore(subscribe, getSnapshot, getServerSnapshot);
 
   useEffect(() => {

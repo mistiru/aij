@@ -11,27 +11,27 @@ export default function TableOfContent() {
     // Append '#' to titles, and build table of content
     let tableOfContent = document.getElementById('table-of-content');
     if (!tableOfContent) return;
-    const titles = document.querySelectorAll('h1[id], h2[id], h3[id], h4[id], h5[id], h6[id]');
-    const titleStack = [];
+    const titles = document.querySelectorAll<HTMLHeadingElement>('h1[id], h2[id], h3[id], h4[id], h5[id], h6[id]');
+    const titleStack: number[] = [];
     for (const title of titles) {
       // Build table of content
       const titleLevel = parseInt(title.tagName.slice(1));
       if (!titleStack.length) titleStack.push(titleLevel);
 
-      let currentLevel;
+      let currentLevel: number | undefined;
       while (titleLevel < (currentLevel = titleStack[titleStack.length - 1])) {
         if (!titleStack.length) {
           alert('Cannot build table of content. Bad title chaining.');
           return;
         }
         titleStack.pop();
-        tableOfContent = tableOfContent.parentNode.parentNode;
+        tableOfContent = tableOfContent.parentElement!.parentElement!;
       }
 
-      if (titleLevel > currentLevel) {
+      if (currentLevel !== undefined && titleLevel > currentLevel) {
         titleStack.push(titleLevel);
         const newTable = document.createElement('ul');
-        tableOfContent.lastChild.appendChild(newTable);
+        tableOfContent.lastElementChild!.appendChild(newTable);
         tableOfContent = newTable;
       }
 

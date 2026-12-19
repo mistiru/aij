@@ -1,9 +1,16 @@
+import type { ReactNode } from 'react';
+
 import FuriganasSwitch from './FuriganasSwitch';
 import GoBackToIndex from './GoBackToIndex';
 import ScrollTopLink from './ScrollTopLink';
 import TableOfContent from './TableOfContent';
 
-export default function TocAndLinks({ furiganas, children }) {
+type Props = {
+  furiganas?: boolean;
+  children?: ReactNode;
+};
+
+export default function TocAndLinks({ furiganas = false, children }: Props) {
   return (
     <div
       className="aij-toc"

@@ -446,7 +446,7 @@ export default function Lesson01() {
                     </th>
                     <th
                       scope="col"
-                      colSpan="2"
+                      colSpan={2}
                     >
                       Écritures d’imprimerie
                     </th>
