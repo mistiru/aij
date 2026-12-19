@@ -2,12 +2,12 @@
 
 export default function ScrollTopLink() {
   return (
-    <a
-      href="#"
+    <button
+      type="button"
       className="scroll-top"
       onClick={() => {
         scrollTo(0, 0);
       }}
-    >Haut de page</a>
+    >Haut de page</button>
   );
 }

@@ -147,12 +147,20 @@ a {
     background-color: gray;
 }
 
-.toc-col a {
+.toc-col a,
+.toc-col .scroll-top {
     color: dimgray;
 }
 
-.toc-col a:hover {
+.toc-col a:hover,
+.toc-col .scroll-top:hover {
     text-decoration: underline;
+}
+
+.scroll-top {
+    padding: 0;
+    border: 0;
+    background: none;
 }
 
 #table-of-content {

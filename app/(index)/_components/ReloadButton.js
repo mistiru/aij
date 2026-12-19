@@ -5,13 +5,13 @@ import { faRotate } from '@fortawesome/free-solid-svg-icons';
 
 export default function ReloadButton() {
   return (
-    <a
-      href="#"
-      className="fs-5 align-middle text-muted"
-      onClick={event => {
-        event.preventDefault();
+    <button
+      type="button"
+      className="btn btn-link p-0 border-0 fs-5 align-middle text-muted"
+      aria-label="Recharger"
+      onClick={() => {
         location.reload();
       }}
-    ><FontAwesomeIcon icon={faRotate} /></a>
+    ><FontAwesomeIcon icon={faRotate} /></button>
   );
 }
