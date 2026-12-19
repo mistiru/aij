@@ -52,6 +52,7 @@
         "react",
         "react-dom",
 
+        "babel-plugin-react-compiler",
         "oxlint"
       ],
       "matchUpdateTypes": ["patch", "minor"],
