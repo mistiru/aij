@@ -25,4 +25,5 @@ jobs:
 
       - name: Run checks and tests
         run: |
+          pnpm check
           pnpm build

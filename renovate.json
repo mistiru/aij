@@ -26,7 +26,11 @@
     },
     {
       "matchManagers": ["npm"],
-      "matchPackageNames": ["next"],
+      "matchPackageNames": [
+        "next",
+
+        "oxfmt"
+      ],
       "matchUpdateTypes": ["patch"],
       "schedule": ["* 9-11 * * 6"],
       "groupName": "constraints-safe",
@@ -46,7 +50,9 @@
         "@fortawesome/react-fontawesome",
         "bootstrap",
         "react",
-        "react-dom"
+        "react-dom",
+
+        "oxlint"
       ],
       "matchUpdateTypes": ["patch", "minor"],
       "schedule": ["* 9-11 * * 6"],

@@ -7,6 +7,7 @@
     "dev": "next dev",
     "build": "next build",
     "start": "next start",
+    "check": "oxlint && oxfmt --check",
     "clean": "rm -rf node_modules .next"
   },
   "dependencies": {
@@ -28,5 +29,8 @@
       "onFail": "download"
     }
   },
-  "devDependencies": {}
+  "devDependencies": {
+    "oxfmt": "^0.81.0",
+    "oxlint": "^1.98.0"
+  }
 }
