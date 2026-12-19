@@ -1,0 +1,99 @@
+// constraints-safe batches the updates that stay within each package's
+// declared range, so they cannot break anything, and merges them once CI
+// passes. A package's rule follows the shape of its range alone (resolve
+// catalog: first), whether it is a dependency or a dev dependency:
+//   ^X.Y.Z (X >= 1)                  patch and minor
+//   ^0.Y.Z, ~X.Y.Z, ~0.Y.Z (Y >= 1)  patch only
+//   ^0.0.Z, ~0.0.Z, exact pin        no rule: nothing in-range is safe
+// Keep each subsection alphabetical, and move a package when a major crosses
+// the boundary (a ^0.x reaching 1.0.0 goes from patch only to patch and minor).
+{
+  $schema: 'https://docs.renovatebot.com/renovate-schema.json',
+  extends: ['config:recommended'],
+  timezone: 'Europe/Paris',
+  minimumReleaseAge: '1 day',
+  automergeStrategy: 'rebase',
+  npm: {
+    // Refreshes the transitive dependencies within their ranges.
+    lockFileMaintenance: {
+      enabled: true,
+      schedule: ['* 9-11 * * 6'],
+      groupName: 'constraints-safe',
+      labels: ['constraints-safe'],
+      automerge: true,
+      // A regenerated lock file has no release date to age, so the check
+      // would stay pending and block the automerge.
+      minimumReleaseAge: null,
+    },
+  },
+  packageRules: [
+    {
+      // Raise the declared range along with the lock file, so package.json
+      // always tells which version runs.
+      matchManagers: ['npm'],
+      rangeStrategy: 'bump',
+    },
+    {
+      matchManagers: ['npm'],
+      matchDepTypes: ['peerDependencies'],
+      rangeStrategy: 'widen',
+    },
+    {
+      matchManagers: ['npm'],
+      matchPackageNames: [
+        // Dependencies (range admits patch only: ^0.x or ~)
+        'next',
+
+        // Dev dependencies (range admits patch only: ^0.x or ~)
+        'oxfmt',
+      ],
+      matchUpdateTypes: ['patch'],
+      schedule: ['* 9-11 * * 6'],
+      groupName: 'constraints-safe',
+      labels: ['constraints-safe'],
+      automerge: true,
+    },
+    {
+      matchManagers: ['npm'],
+      matchPackageNames: [
+        // Meta dependencies
+        'node',
+        'pnpm',
+
+        // Dependencies (range admits minor: ^>=1.x)
+        '@fortawesome/fontawesome-svg-core',
+        '@fortawesome/free-brands-svg-icons',
+        '@fortawesome/free-regular-svg-icons',
+        '@fortawesome/free-solid-svg-icons',
+        '@fortawesome/react-fontawesome',
+        'bootstrap',
+        'react',
+        'react-dom',
+
+        // Dev dependencies (range admits minor: ^>=1.x)
+        'babel-plugin-react-compiler',
+        'oxlint',
+      ],
+      matchUpdateTypes: ['patch', 'minor'],
+      schedule: ['* 9-11 * * 6'],
+      groupName: 'constraints-safe',
+      labels: ['constraints-safe'],
+      automerge: true,
+    },
+    {
+      // Actions are pinned to an exact tag, so no range tells what is in-range:
+      // non-major updates are trusted by semver alone, majors stay for a human.
+      matchManagers: ['github-actions'],
+      matchPackageNames: ['renovatebot/github-action'],
+      matchUpdateTypes: ['patch', 'minor'],
+      automerge: true,
+    },
+    {
+      // A Node major lands everywhere at once (devEngines, types), in one PR
+      // merged by hand: renovate adds late releases to the open PR.
+      matchPackageNames: ['node', '@types/node'],
+      matchUpdateTypes: ['major'],
+      groupName: 'node major',
+    },
+  ],
+}
